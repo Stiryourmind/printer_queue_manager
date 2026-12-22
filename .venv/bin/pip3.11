@@ -1,0 +1,8 @@
+#!/Users/stir/Documents/Codex/2026-12-22/i-n/outputs/printer_queue_manager/printer_queue_manager/.venv/bin/python3.11
+# -*- coding: utf-8 -*-
+import re
+import sys
+from pip._internal.cli.main import main
+if __name__ == '__main__':
+    sys.argv[0] = re.sub(r'(-script\.pyw|\.exe)?$', '', sys.argv[0])
+    sys.exit(main())
